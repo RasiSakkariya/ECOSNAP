@@ -1,16 +1,23 @@
-# eco_snap
+# 🌍 EcoSnap - Smart Waste Management System
 
-A new Flutter project.
+EcoSnap is a cross-platform smart waste management application built using Flutter. The project aims to digitally streamline waste collection and tracking through a clean, intuitive, and highly responsive user interface. 
 
-## Getting Started
+This project was developed by a dedicated 4-member college team.
 
-This project is a starting point for a Flutter application.
+## 🚀 Live Demo & Downloads
 
-A few resources to get you started if this is your first Flutter project:
+- **Live Web App:** [Click here to explore EcoSnap Web](https://eco-snap-client.vercel.app/)
+- **Android App (APK):** [Download the Android App](https://github.com/RasiSakkariya/ECOSNAP/releases/latest)
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## ✨ Key Features
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Cross-Platform Support:** Works seamlessly natively on Android and across all modern web browsers.
+- **Smart Waste Tracking:** Efficiently designed to track and manage waste management processes.
+- **User-Friendly Dashboard:** Clean and intuitive interface for easy navigation and data monitoring.
+- **Responsive Design:** Beautifully adapts to mobile, tablet, and desktop screen sizes.
+
+## 🛠️ Tech Stack
+
+- **Framework:** Flutter
+- **Language:** Dart
+- **Deployment:** Vercel (Web), GitHub Releases (APK)
